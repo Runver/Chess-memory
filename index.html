@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess Memory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="jogo">
+    <h1>♔ Chess Memory</h1>
+    <h3>Teste sua memória: encontre todos os pares de peças de xadrez!</h3>
+
+    <section class="painel">
+      <div class="stat">⏱️ Tempo: <span id="tempo">00:00</span></div>
+      <div class="stat">🎯 Jogadas: <span id="jogadas">00</span></div>
+      <div class="stat">🏆 Pares: <span id="pares">0/8</span></div>
+    </section>
+
+    <section class="grid-memoria" aria-label="Tabuleiro do jogo da memória">
+      <!-- As cartas são geradas pelo script.js -->
+    </section>
+
+    <button id="reiniciar" class="btn-reiniciar">🔄 Reiniciar</button>
+
+    <div id="vitoria" class="overlay" hidden>
+      <div class="caixa-vitoria">
+        <h2>🏆 Parabéns!</h2>
+        <p>Você encontrou todos os pares!</p>
+        <p id="estatisticas"></p>
+        <button id="jogar-novamente">Jogar novamente 🎮</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
